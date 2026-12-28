@@ -1,4 +1,4 @@
-# Flasker - refactored project
+# LAN CRAWLER - everything to crawl into lan
 
 ## Setup
 
